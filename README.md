@@ -8,7 +8,7 @@ A list of general thoughts:
 - Minimal gap between two primes is 2.
 - What happens to the gap on the way to infinity?
 ## On a hypothetical function
-- Let's introduce a gup function GF(n) so that it equals to the minimal possible gap between two neighboring primes bigger then n.
+- Let's introduce a gap function GF(n) so that it equals to the minimal possible gap between two neighboring primes bigger than n.
 - Imagine a hypothetical smooth and continuous magic function MF(x) which extends GF to real numbers (in analogy with Gamma function and n!)  
 - For the relatively long time on the way to infinity the MF stays equal to 2.
 ## On the latest twin prime
@@ -21,7 +21,7 @@ A list of general thoughts:
 ## On the upper limit
 - Yitang Zhang has shown that there is a limit of MF and later the Polymath squished it to 246.
 - If MF keeps growing as in previous chapter it must hit the upper limit.
-## TO-BE-NAMED
+## Two Scenarios
 - The above means only 2 ways possible here.
 - The firs is the MF never starts growing and stays at 2 till infinity
 - Or the second is the MF somewhere gets the negative second derivative which causes the fist derivative came back to 0 and the MF stuck at some value more than 2 and less then 248.
