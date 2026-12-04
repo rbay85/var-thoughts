@@ -8,8 +8,8 @@ A list of general thoughts:
 - Minimal gap between two primes is 2.
 - What happens to the gap on the way to infinity?
 ## On a hypothetical function
-- Let's introduce a hypothetical magic function MF(x) so that it equals to the minimal possible gap between two neighboring primes bigger then x.
-TODO: rework definition to transit from the step function to a smooth one
+- Let's introduce a gup function GF(n) so that it equals to the minimal possible gap between two neighboring primes bigger then n.
+- Imagine a hypothetical smooth and continuous magic function MF(x) which extends GF to real numbers (in analogy with Gamma function and n!)  
 - For the relatively long time on the way to infinity the MF stays equal to 2.
 ## On the latest twin prime
 - If the nature of the prime numbers for some reason 'decides' to drop twins starting from x1 the MF became equals more then 2, e.g. it became 4. 
