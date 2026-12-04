@@ -9,6 +9,7 @@ A list of general thoughts:
 - What happens to the gap on the way to infinity?
 ## On a hypothetical function
 - Let's introduce a hypothetical magic function MF(x) so that it equals to the minimal possible gap between two neighboring primes bigger then x.
+TODO: rework definition to transit from the step function to a smooth one
 - For the relatively long time on the way to infinity the MF stays equal to 2.
 ## On the latest twin prime
 - If the nature of the prime numbers for some reason 'decides' to drop twins starting from x1 the MF became equals more then 2, e.g. it became 4. 
@@ -24,3 +25,5 @@ A list of general thoughts:
 - The above means only 2 ways possible here.
 - The firs is the MF never starts growing and stays at 2 till infinity
 - Or the second is the MF somewhere gets the negative second derivative which causes the fist derivative came back to 0 and the MF stuck at some value more than 2 and less then 248.
+## Conclusion 
+- If we eventually find out that there are finite twin primes we also need to explain why the gap stops growing. 
